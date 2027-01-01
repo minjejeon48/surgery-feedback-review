@@ -46,7 +46,7 @@ CSS = """
 <style>
 html, body, [class*="css"], .stMarkdown, .stTextInput, .stTextArea, .stRadio, .stButton button, .stSelectbox {
   font-family: 'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo','Noto Sans KR',sans-serif; }
-.block-container {padding-top: 1.4rem; max-width: 1420px;}
+.block-container {padding-top: 4rem; max-width: 1420px;}   /* 위쪽 Streamlit 머리줄(약 60px)에 가려지지 않게 */
 .sfb-hero {background: linear-gradient(90deg,#0F2747,#1E4E8C); color:#fff; border-radius:10px; padding:8px 16px; margin-bottom:8px;}
 .sfb-hero h1 {font-size:1.1rem; margin:0; padding:0; color:#fff; font-weight:700;}
 .sfb-hero p {margin:2px 0 0 0; font-size:0.8rem; color:#D6E2F5;}
@@ -86,7 +86,7 @@ html, body, [class*="css"], .stMarkdown, .stTextInput, .stTextArea, .stRadio, .s
 .st-key-navrow1 [data-testid="stHorizontalBlock"], .st-key-navrow2 [data-testid="stHorizontalBlock"] {flex-wrap: nowrap !important;}
 .st-key-navrow1 [data-testid="stColumn"], .st-key-navrow2 [data-testid="stColumn"] {min-width: 0 !important; flex: 1 1 0 !important;}
 @media (max-width: 640px) {
-  .block-container {padding-top: 3.4rem;}
+  .block-container {padding-top: 4rem;}
   .sfb-hero h1 {font-size:1.0rem;} .sfb-hero p {font-size:0.76rem;}
   .sfb-start h3 {font-size:1.2rem;}
 }
