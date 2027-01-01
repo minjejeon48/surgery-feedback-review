@@ -1,0 +1,4 @@
+# 외과 학습 피드백 v3.1 공개 시연판
+# 시험한 버전: streamlit 1.68.0 (Python 3.13)
+streamlit>=1.40,<2
+pandas>=1.5
